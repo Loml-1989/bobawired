@@ -1,0 +1,23 @@
+body {
+    background-image: url('cool.jpg');
+    color: black;
+    align-items: center;
+}
+
+hr {
+    width: 30px;
+}
+
+blockquote {
+    text-align: center;
+    font-style: italic;
+    margin: 20px auto;
+    padding: 10px 20px;
+}
+
+.button {
+    display: block;
+    margin: 0 auto;
+    padding: 2px;
+    margin: 10px auto;
+}

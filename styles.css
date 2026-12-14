@@ -8,6 +8,17 @@ hr {
     width: 30px;
 }
 
+h1::after {
+    content: "_";
+    animation: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
+
 blockquote {
     text-align: center;
     font-style: italic;
@@ -20,4 +31,9 @@ blockquote {
     margin: 0 auto;
     padding: 2px;
     margin: 10px auto;
+}
+
+.button:hover {
+    background: #111;
+    color: #fff;
 }
